@@ -1,9 +1,10 @@
-export function resolveBaseUrl(fallbackOrigin = ""): string {
-  const configured = process.env.NEXT_PUBLIC_BASE_URL?.trim();
-  const base = configured ? configured : fallbackOrigin;
-  return base.replace(/\/+$/, "");
+const DEFAULT_BASE_URL = "https://url.phme.dev";
+
+export function resolveBaseUrl(): string {
+  const configured = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  return (configured || DEFAULT_BASE_URL).replace(/\/+$/, "");
 }
 
-export function buildShortUrl(code: string, fallbackOrigin = ""): string {
-  return `${resolveBaseUrl(fallbackOrigin)}/${code}`;
+export function buildShortUrl(code: string): string {
+  return `${resolveBaseUrl()}/${code}`;
 }

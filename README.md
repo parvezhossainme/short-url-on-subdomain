@@ -34,7 +34,7 @@ Open http://localhost:3000.
 | ----------------------- | -------------------- | ---------------------------------------------------------- |
 | `DATABASE_URL`          | App runtime          | Neon **pooled** connection (hostname contains `-pooler`)   |
 | `DATABASE_URL_UNPOOLED` | Prisma CLI           | Neon **direct** connection, for `migrate` / `db push`      |
-| `NEXT_PUBLIC_BASE_URL`  | Link generation / UI | Public origin, no trailing slash                           |
+| `NEXT_PUBLIC_SITE_URL`  | Link generation / UI | Optional public origin override; defaults to `https://url.phme.dev` |
 
 Copy both strings from the Neon console under **Connect**.
 
@@ -85,5 +85,5 @@ curl -X POST http://localhost:3000/api/url-short \
 
 ## Deploying
 
-1. Set `DATABASE_URL`, `DATABASE_URL_UNPOOLED`, and `NEXT_PUBLIC_BASE_URL` in your host's environment.
-2. Point the `url.phme.dev` domain at the deployment and set it as the canonical origin in `NEXT_PUBLIC_BASE_URL`.
+1. Set `DATABASE_URL` and `DATABASE_URL_UNPOOLED` in your host's environment.
+2. Point the `url.phme.dev` domain at the deployment. Short links default to `https://url.phme.dev`; set `NEXT_PUBLIC_SITE_URL` only if you need a different origin.

@@ -30,7 +30,7 @@ export async function POST(request: NextRequest) {
 
   try {
     const entry = await createShortUrl(body.url, body.customCode);
-    const shortUrl = buildShortUrl(entry.code, request.nextUrl.origin);
+    const shortUrl = buildShortUrl(entry.code);
 
     return NextResponse.json({ item: entry, shortUrl }, { status: 201 });
   } catch (error) {

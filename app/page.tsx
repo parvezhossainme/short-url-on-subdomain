@@ -8,6 +8,7 @@ import { CopyButton } from "@/components/copy-button";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { resolveBaseUrl } from "@/lib/base-url";
 
 type ShortUrlResult = {
   code: string;
@@ -15,7 +16,7 @@ type ShortUrlResult = {
   targetUrl: string;
 };
 
-const BASE_URL = (process.env.NEXT_PUBLIC_BASE_URL ?? "").replace(/\/+$/, "");
+const BASE_URL = resolveBaseUrl();
 const BASE_LABEL = BASE_URL.replace(/^https?:\/\//, "");
 
 function classifyError(message: string): "url" | "code" | null {
