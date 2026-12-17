@@ -18,7 +18,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "URL Shortener",
-  description: "Create short links on url.parvezhossainme.com",
+  description: "Create short links on url.phme.dev",
 };
 
 export const viewport: Viewport = {
@@ -56,7 +56,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                   <Link2 aria-hidden="true" className="size-4" />
                 </span>
                 <span className="truncate text-sm font-medium tracking-tight sm:text-[0.95rem]">
-                  url.parvezhossainme.com
+                  url.phme.dev
                 </span>
               </span>
               <ThemeToggle />
@@ -69,7 +69,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 
           <footer className="border-t border-border/60 py-7">
             <p className="mx-auto max-w-5xl px-6 text-center text-xs text-muted-foreground">
-              Short links for parvezhossainme.com
+              Short links for phme.dev
             </p>
           </footer>
         </ThemeProvider>

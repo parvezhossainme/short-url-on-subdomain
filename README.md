@@ -1,9 +1,9 @@
 # short-url
 
-A standalone URL shortener that serves links at the root of **`url.parvezhossainme.com`**:
+A standalone URL shortener that serves links at the root of **`url.phme.dev`**:
 
 ```
-https://url.parvezhossainme.com/<code>  ->  https://target.example.com/...
+https://url.phme.dev/<code>  ->  https://target.example.com/...
 ```
 
 Extracted from a larger portfolio app into a focused Next.js project.
@@ -73,7 +73,7 @@ curl -X POST http://localhost:3000/api/url-short \
 ```json
 {
   "item": { "code": "launch", "targetUrl": "https://example.com/", "clicks": 0, "createdAt": "..." },
-  "shortUrl": "https://url.parvezhossainme.com/launch"
+  "shortUrl": "https://url.phme.dev/launch"
 }
 ```
 
@@ -86,4 +86,4 @@ curl -X POST http://localhost:3000/api/url-short \
 ## Deploying
 
 1. Set `DATABASE_URL`, `DATABASE_URL_UNPOOLED`, and `NEXT_PUBLIC_BASE_URL` in your host's environment.
-2. Point the `url.parvezhossainme.com` domain at the deployment and set it as the canonical origin in `NEXT_PUBLIC_BASE_URL`.
+2. Point the `url.phme.dev` domain at the deployment and set it as the canonical origin in `NEXT_PUBLIC_BASE_URL`.

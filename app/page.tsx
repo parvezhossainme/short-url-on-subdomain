@@ -133,7 +133,7 @@ export default function UrlShortenerPage() {
           <p className="anim-delay-2 animate-rise mt-4 text-pretty text-base text-muted-foreground sm:text-lg">
             Paste a long URL and get a short one at{" "}
             <span className="font-mono text-[0.92em] font-medium text-foreground">
-              url.parvezhossainme.com
+              url.phme.dev
             </span>
             .
           </p>
